@@ -31,6 +31,8 @@
 python tools/mh_compile_offline.py --game 'D:\Games\KillingFloor' --out '.\out-code'
 ```
 
+Скрипт читает `System/Default.ini` как шаблон и дописывает `EditPackages` в отдельную копию `MHBuild.ini`. Игровой `Default.ini` для подключения HUD редактировать не нужно.
+
 Для пересборки замен игровых ресурсов нужны Python с Pillow и оригинальные пакеты из своей копии игры. Скрипт берёт изображения и изменения из каталога `resources/`.
 
 ```powershell
@@ -39,4 +41,34 @@ python tools/mh_build_resources.py --game 'D:\Games\KillingFloor' --out '.\out-r
 
 Если редактируете PNG, добавьте `--texconv 'D:\Tools\texconv.exe'`. Для ресурсов из Sunrise добавьте `--sunrise-cache 'D:\Games\KillingFloor\Cache'`. Источник `Masters_perk_T.utx` с обычным именем можно указать через `--sunrise-packages`.
 
-Для проверки скопируйте четыре `.u` из `out-code/` в `System/` тестовой копии игры. В `out-resources/` файлы уже разложены по путям `System/`, `Textures/` и, при сборке серверных ресурсов, `Cache/`. Для подключения положите `config/ModernHUD.ini` в `System/` и перенесите строки из `*.launch.ini` в соответствующие секции своих INI. Фрагменты `*.visual.ini` содержат графические настройки профиля. Оба сборщика записывают результат в отдельную папку.
+## Подключение в тестовой копии игры
+
+Скопируйте четыре `.u` из `out-code/` и `config/ModernHUD.ini` в `System/`. Из `out-resources/` перенесите подготовленные файлы по их путям `System/`, `Textures/` и, если собрали ресурсы Sunrise, `Cache/`.
+
+В `System/KillingFloor.ini` задайте следующие ключи в существующих секциях. `Language=rus` включает русские подписи и русский атлас шрифта.
+
+```ini
+[Engine.Engine]
+Language=rus
+
+[Engine.GameEngine]
+MainMenuClass=ModernHUD.MHMainMenu
+```
+
+В `System/User.ini` задайте класс списка правил для четырёх вкладок браузера серверов.
+
+```ini
+[GUI2K4.UT2k4Browser_ServerListPageFavorites]
+RulesListBoxClass=ModernHUD.MHRulesListBox
+
+[KFGUI.KFServerListPageFriends]
+RulesListBoxClass=ModernHUD.MHRulesListBox
+
+[GUI2K4.UT2k4Browser_ServerListPageLAN]
+RulesListBoxClass=ModernHUD.MHRulesListBox
+
+[KFGUI.KFServerListPageInternet]
+RulesListBoxClass=ModernHUD.MHRulesListBox
+```
+
+Эти же ключи есть в [KillingFloor.launch.ini](config/KillingFloor.launch.ini) и [User.launch.ini](config/User.launch.ini). Заменяйте имеющиеся значения вместо дублирования ключей и сохраняйте кодировку своих INI. Фрагменты `*.visual.ini` содержат графические настройки профиля.
