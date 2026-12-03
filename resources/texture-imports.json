@@ -1,0 +1,2258 @@
+[
+  {
+    "object": "red_SliderGripBlurry",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/SliderGripBlurry.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_buttonGreyLight01",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/buttonGreyLight01.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Item_box_bar_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Item_box_bar_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Item_box_box_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Item_box_box_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Med_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Med_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Med_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Med_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Med_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Med_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Perk_box",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Perk_box.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Thick_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Thick_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Thick_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Thick_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Thick_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Thick_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_button_Highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/button_Highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_button_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/button_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_checkbox_highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/checkbox_highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_spinner_highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/spinner_highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_spinner_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/spinner_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "red_Arrow",
+    "group": "Accent",
+    "asset": "Textures/Acc/red/Arrow.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_SliderGripBlurry",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/SliderGripBlurry.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_buttonGreyLight01",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/buttonGreyLight01.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Item_box_bar_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Item_box_bar_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Item_box_box_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Item_box_box_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Med_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Med_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Med_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Med_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Med_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Med_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Perk_box",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Perk_box.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Thick_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Thick_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Thick_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Thick_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Thick_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Thick_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_button_Highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/button_Highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_button_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/button_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_checkbox_highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/checkbox_highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_spinner_highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/spinner_highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_spinner_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/spinner_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "yellow_Arrow",
+    "group": "Accent",
+    "asset": "Textures/Acc/yellow/Arrow.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_SliderGripBlurry",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/SliderGripBlurry.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_buttonGreyLight01",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/buttonGreyLight01.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Item_box_bar_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Item_box_bar_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Item_box_box_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Item_box_box_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Med_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Med_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Med_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Med_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Med_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Med_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Perk_box",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Perk_box.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Thick_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Thick_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Thick_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Thick_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Thick_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Thick_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_button_Highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/button_Highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_button_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/button_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_checkbox_highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/checkbox_highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_spinner_highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/spinner_highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_spinner_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/spinner_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "blue_Arrow",
+    "group": "Accent",
+    "asset": "Textures/Acc/blue/Arrow.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_SliderGripBlurry",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/SliderGripBlurry.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_buttonGreyLight01",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/buttonGreyLight01.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Item_box_bar_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Item_box_bar_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Item_box_box_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Item_box_box_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Med_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Med_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Med_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Med_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Med_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Med_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Perk_box",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Perk_box.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Thick_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Thick_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Thick_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Thick_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Thick_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Thick_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_button_Highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/button_Highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_button_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/button_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_checkbox_highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/checkbox_highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_spinner_highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/spinner_highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_spinner_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/spinner_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "pink_Arrow",
+    "group": "Accent",
+    "asset": "Textures/Acc/pink/Arrow.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_SliderGripBlurry",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/SliderGripBlurry.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_buttonGreyLight01",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/buttonGreyLight01.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Item_box_bar_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Item_box_bar_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Item_box_box_Highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Item_box_box_Highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Med_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Med_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Med_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Med_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Med_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Med_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Perk_box",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Perk_box.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Thick_border",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Thick_border.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Thick_border_SlightTransparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Thick_border_SlightTransparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Thick_border_Transparent",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Thick_border_Transparent.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_button_Highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/button_Highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_button_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/button_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_checkbox_highlight",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/checkbox_highlight.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_spinner_highlighted",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/spinner_highlighted.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_spinner_pressed",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/spinner_pressed.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "white_Arrow",
+    "group": "Accent",
+    "asset": "Textures/Acc/white/Arrow.tga",
+    "source": "MHAccentTex.uc"
+  },
+  {
+    "object": "MHGradH",
+    "group": null,
+    "asset": "Textures/MHGradH.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMBtn0",
+    "group": null,
+    "asset": "Textures/MMBtn0.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMBtn1",
+    "group": null,
+    "asset": "Textures/MMBtn1.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMBtn2",
+    "group": null,
+    "asset": "Textures/MMBtn2.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoPlay",
+    "group": null,
+    "asset": "Textures/MMIcoPlay.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoNet",
+    "group": null,
+    "asset": "Textures/MMIcoNet.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoProfile",
+    "group": null,
+    "asset": "Textures/MMIcoProfile.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoSettings",
+    "group": null,
+    "asset": "Textures/MMIcoSettings.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoQuit",
+    "group": null,
+    "asset": "Textures/MMIcoQuit.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoHex",
+    "group": null,
+    "asset": "Textures/MMIcoHex.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoHost",
+    "group": null,
+    "asset": "Textures/MMIcoHost.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMIcoWorkshop",
+    "group": null,
+    "asset": "Textures/MMIcoWorkshop.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMLogoBase",
+    "group": null,
+    "asset": "Textures/MMLogoBase.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MMLogoTint",
+    "group": null,
+    "asset": "Textures/MMLogoTint.tga",
+    "source": "MHMainLook.uc"
+  },
+  {
+    "object": "MHPanel",
+    "group": null,
+    "asset": "Textures/MHPanel.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHPanelEdge",
+    "group": null,
+    "asset": "Textures/MHPanelEdge.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHWheel",
+    "group": null,
+    "asset": "Textures/MHWheel.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoSpeed",
+    "group": null,
+    "asset": "Textures/IcoSpeed.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHSheen",
+    "group": null,
+    "asset": "Textures/MHSheen.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHWhite",
+    "group": null,
+    "asset": "Textures/MHWhite.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHEcg",
+    "group": null,
+    "asset": "Textures/MHEcg.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHRing",
+    "group": null,
+    "asset": "Textures/MHRing.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHArc",
+    "group": null,
+    "asset": "Textures/MHArc.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHDisc",
+    "group": null,
+    "asset": "Textures/MHDisc.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoHealth",
+    "group": null,
+    "asset": "Textures/IcoHealth.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoArmor",
+    "group": null,
+    "asset": "Textures/IcoArmor.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoWeight",
+    "group": null,
+    "asset": "Textures/IcoWeight.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoClip",
+    "group": null,
+    "asset": "Textures/IcoClip.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoGrenade",
+    "group": null,
+    "asset": "Textures/IcoGrenade.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoCash",
+    "group": null,
+    "asset": "Textures/IcoCash.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoBullet",
+    "group": null,
+    "asset": "Textures/IcoBullet.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoFlashOn",
+    "group": null,
+    "asset": "Textures/IcoFlashOn.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoFlashOff",
+    "group": null,
+    "asset": "Textures/IcoFlashOff.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoBolt",
+    "group": null,
+    "asset": "Textures/IcoBolt.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoSyringe",
+    "group": null,
+    "asset": "Textures/IcoSyringe.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoFlame",
+    "group": null,
+    "asset": "Textures/IcoFlame.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoRocket",
+    "group": null,
+    "asset": "Textures/IcoRocket.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoArrowhead",
+    "group": null,
+    "asset": "Textures/IcoArrowhead.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoZedTime",
+    "group": null,
+    "asset": "Textures/IcoZedTime.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoDecap",
+    "group": null,
+    "asset": "Textures/IcoDecap.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoInvisTime",
+    "group": null,
+    "asset": "Textures/IcoInvisTime.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoInvisCharges",
+    "group": null,
+    "asset": "Textures/IcoInvisCharges.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoMedkit",
+    "group": null,
+    "asset": "Textures/IcoMedkit.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoAmmobox",
+    "group": null,
+    "asset": "Textures/IcoAmmobox.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoM79",
+    "group": null,
+    "asset": "Textures/IcoM79.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoSaw",
+    "group": null,
+    "asset": "Textures/IcoSaw.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoBullets",
+    "group": null,
+    "asset": "Textures/IcoBullets.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoPipebomb",
+    "group": null,
+    "asset": "Textures/IcoPipebomb.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoPoison",
+    "group": null,
+    "asset": "Textures/IcoPoison.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoFreeze",
+    "group": null,
+    "asset": "Textures/IcoFreeze.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoFlameTank",
+    "group": null,
+    "asset": "Textures/IcoFlameTank.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoInvisCooldown",
+    "group": null,
+    "asset": "Textures/IcoInvisCooldown.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoShell",
+    "group": null,
+    "asset": "Textures/IcoShell.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoHusk",
+    "group": null,
+    "asset": "Textures/IcoHusk.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoZED",
+    "group": null,
+    "asset": "Textures/IcoZED.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "IcoFirebomb",
+    "group": null,
+    "asset": "Textures/IcoFirebomb.tga",
+    "source": "MHOverlay.uc"
+  },
+  {
+    "object": "MHP_Berserker_Green",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Red",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Master",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Berserker_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Berserker_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Green",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Red",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Master",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Commando_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Commando_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Green",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Red",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Master",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Chemist_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Chemist_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Green",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Red",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Master",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Medic_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Medic_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Green",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Red",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Master",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Demolition_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Demolition_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Green",
+    "group": null,
+    "asset": "Textures/MHP_Support_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Support_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Support_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Support_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Red",
+    "group": null,
+    "asset": "Textures/MHP_Support_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Support_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Support_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Support_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Master",
+    "group": null,
+    "asset": "Textures/MHP_Support_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Support_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Support_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Green",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Red",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Master",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Saboteur_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Saboteur_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Green",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Red",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Master",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Juggernaut_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Juggernaut_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Green",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Red",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Master",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Infiltrator_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Infiltrator_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Green",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Red",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Master",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Gunfighter_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Gunfighter_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Green",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Orange",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Blue",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Purple",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Red",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Silver",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Dark",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Gold",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Master",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_SharpShooter_Elite",
+    "group": null,
+    "asset": "Textures/MHP_SharpShooter_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Green",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Green.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Orange",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Orange.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Blue",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Blue.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Purple",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Purple.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Red",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Red.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Silver",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Silver.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Dark",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Dark.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Gold",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Gold.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Master",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Master.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "MHP_Engineer_Elite",
+    "group": null,
+    "asset": "Textures/MHP_Engineer_Elite.tga",
+    "source": "MHPerkArt.uc"
+  },
+  {
+    "object": "STIcoGame",
+    "group": null,
+    "asset": "Textures/STIcoGame.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "STIcoVideo",
+    "group": null,
+    "asset": "Textures/STIcoVideo.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "STIcoAudio",
+    "group": null,
+    "asset": "Textures/STIcoAudio.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "STIcoKeys",
+    "group": null,
+    "asset": "Textures/STIcoKeys.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "STIcoMouse",
+    "group": null,
+    "asset": "Textures/STIcoMouse.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "STIcoHud",
+    "group": null,
+    "asset": "Textures/STIcoHud.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoNews",
+    "group": null,
+    "asset": "Textures/BRIcoNews.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoStar",
+    "group": null,
+    "asset": "Textures/BRIcoStar.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoUsers",
+    "group": null,
+    "asset": "Textures/BRIcoUsers.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoLan",
+    "group": null,
+    "asset": "Textures/BRIcoLan.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoNet",
+    "group": null,
+    "asset": "Textures/BRIcoNet.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoEye",
+    "group": null,
+    "asset": "Textures/BRIcoEye.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoBack",
+    "group": null,
+    "asset": "Textures/BRIcoBack.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoRefresh",
+    "group": null,
+    "asset": "Textures/BRIcoRefresh.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "MHBrowserBg",
+    "group": null,
+    "asset": "Textures/MHBrowserBg.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "MHMenuBg",
+    "group": null,
+    "asset": "Textures/MHMenuBg.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "BRIcoFilter",
+    "group": null,
+    "asset": "Textures/BRIcoFilter.tga",
+    "source": "MHSettingsLook.uc"
+  },
+  {
+    "object": "MHWFill_1",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_1.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_1",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_1.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_1",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_1.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_2",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_2.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_2",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_2.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_2",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_2.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_3",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_3.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_3",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_3.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_3",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_3.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_4",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_4.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_4",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_4.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_4",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_4.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_5",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_5.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_5",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_5.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_5",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_5.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_6",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_6.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_6",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_6.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_6",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_6.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_7",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_7.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_7",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_7.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_7",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_7.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_8",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_8.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_8",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_8.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_8",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_8.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_9",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_9.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_9",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_9.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_9",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_9.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_10",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_10.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_10",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_10.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_10",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_10.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_11",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_11.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_11",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_11.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_11",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_11.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_12",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_12.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_12",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_12.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_12",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_12.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_13",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_13.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_13",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_13.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_13",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_13.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_14",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_14.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_14",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_14.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_14",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_14.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_15",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_15.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_15",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_15.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_15",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_15.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_16",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_16.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_16",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_16.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_16",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_16.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_17",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_17.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_17",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_17.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_17",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_17.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_18",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_18.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_18",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_18.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_18",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_18.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_19",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_19.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_19",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_19.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_19",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_19.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_20",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_20.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_20",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_20.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_20",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_20.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_21",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_21.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_21",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_21.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_21",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_21.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_22",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_22.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_22",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_22.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_22",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_22.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_23",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_23.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_23",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_23.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_23",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_23.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_24",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_24.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_24",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_24.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_24",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_24.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_25",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_25.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_25",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_25.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_25",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_25.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_26",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_26.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_26",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_26.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_26",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_26.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_27",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_27.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_27",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_27.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_27",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_27.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_28",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_28.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_28",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_28.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_28",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_28.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_29",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_29.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_29",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_29.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_29",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_29.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_30",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_30.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_30",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_30.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_30",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_30.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_31",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_31.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_31",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_31.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_31",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_31.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWFill_32",
+    "group": null,
+    "asset": "Textures/Wheel/MHWFill_32.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWEdge_32",
+    "group": null,
+    "asset": "Textures/Wheel/MHWEdge_32.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWArc_32",
+    "group": null,
+    "asset": "Textures/Wheel/MHWArc_32.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWCenter_1",
+    "group": null,
+    "asset": "Textures/Wheel/MHWCenter_1.tga",
+    "source": "MHWheelArt.uc"
+  },
+  {
+    "object": "MHWMark_1",
+    "group": null,
+    "asset": "Textures/Wheel/MHWMark_1.tga",
+    "source": "MHWheelArt.uc"
+  }
+]
